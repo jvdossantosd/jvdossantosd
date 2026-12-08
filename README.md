@@ -1,19 +1,19 @@
-Olá, eu sou o João Victor 👋
+# Olá, eu sou o João Victor 👋
 
 Estudante do Técnico em Mecânica Industrial, com o objetivo de me tornar
 Engenheiro Mecânico. Gosto de unir mecânica e tecnologia, criando
 ferramentas com apoio de IA.
 
-🔧 Projetos
+## 🔧 Projetos
 - [Almox](https://almox-dusky.vercel.app): controle de estoque com entradas, saídas e painel de reposição
-- [Caixa de Ferramentas do Mecânico](https://caixaferramenta.vercel.app/): calculadoras e tabelas de consulta para mecânica industrial, usinagem e soldagem
+- [Caixa de Ferramentas do Mecânico](https://caixaferramenta.vercel.app): calculadoras e tabelas de consulta para mecânica industrial, usinagem e soldagem
 
-📚 Estudando
+## 📚 Estudando
 - Técnico em Mecânica Industrial
 - Soldagem (Eletrodo Revestido, MIG, MAG, TIG e Oxigás)
 - Fundação Projeto Pescar
 
-🧠 Cursos concluídos
+## 🧠 Cursos concluídos
 Algoritmos · MySQL · Manutenção de Computadores · Mecânica Básica de Automóveis · Injeção Eletrônica · IA na Prática · Inglês Básico
 
 # Hi, I'm João Victor, from Brazil 👋 🇧🇷
@@ -28,7 +28,6 @@ _The apps are in Portuguese._
 
 - [Mechanic's Toolbox](https://caixaferramenta.vercel.app): calculators and reference tables for industrial mechanics, machining and welding
 - [Almox](https://almox-dusky.vercel.app): inventory control with stock in/out tracking and a restocking dashboard
-- RPG Studio: character sheets for a supernatural horror RPG (in development)
 
 ## 📚 Currently studying
 - Industrial Mechanics technical program
